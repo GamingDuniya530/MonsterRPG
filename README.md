@@ -1,30 +1,28 @@
-<!DOCTYPE html>
-<html lang="en">
+<div align="center">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@300;400;700&display=swap" rel="stylesheet" />
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: "Comic Neue", cursive;
-        }
-        #root{
-            display: flex;
-            flex-direction: column;
-        }
+# Monster RPG
 
-        #root > h1{
-            margin: auto;
-        }
-    </style>
-</head>
-    <body>
-        <div id="root">
-            <h1>A game about defeating minecraft mosnter in a turn based 2D RPG</h1>
-        </div>
-    </body>
-</html>
+### A game about defeating Minecraft monsters
+### in a turn-based 2D RPG!
+
+<img src="assets/banner.png" width="700">
+
+</div>
+
+---
+
+## 🎮 About the Game
+
+A 2D turn-based RPG inspired by Minecraft.
+
+## 🛠️ Technologies
+
+- HTML
+- CSS
+- JavaScript
+
+## 🚀 Features
+
+- Turn-based combat
+- Minecraft-inspired monsters
+- RPG mechanics
