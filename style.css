@@ -105,12 +105,25 @@ body {
 }
 .card img{
     display: block;
-    width: 90%;
+    width: 80%;
     aspect-ratio: 1;
     border-radius: 1rem;
 
     position: relative;
     top: -1rem;
+}
+
+.hp-animation {
+    transform: scale(1.05);
+    color: rgb(255, 97, 97);
+}
+.hp-animation-heal {
+    transform: scale(1.05);
+    color: rgb(97, 255, 100);
+}
+
+#enemy_card h4{
+    transition: transform 0.2s ease, color 0.2s ease;
 }
 
 #player_stats {
@@ -125,37 +138,37 @@ body {
 }
 #player_stats h4{
     font-size: x-large;
+    transition: transform 0.2s ease, color 0.2s ease;
 }
 
-#player_moves{
+#player_moves {
     flex: 1;
-    height: 90%;
-    padding: 2rem;
-    margin-right: 2rem;
-    gap: 2rem;
+    /* background-color: red; */
+    opacity: .5;
+    height: 100%;
 
-    /* background-color: rgba(0, 247, 255, 0.5); */
 
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-auto-rows: 1fr;
+
+    align-items: center;
+    justify-items: center;
+
 }
 
 #player_moves button {
-    color: white;
+    height: 90%;
+    aspect-ratio: 4 / 1;
 
-    font-size: 3rem;
     border: none;
-    border-radius: 2rem;
-    padding: 1rem 4rem;
-    margin-top: 1rem;
-
-    background-color: rgba(0, 0, 0, 0.3);
+    background-color: rgba(0, 0, 0, .2);
+    border-radius: 1rem;
 
     transition: transform 0.2s, background-color 0.2s;
 }
 
 #player_moves button:hover {
-    transform: scale(1.05);
-    background-color: rgba(255, 0, 208, 0.5);
+    transform: scale(1.02);
+    background-color: rgba(0, 0, 0, .1);
 }

@@ -7,5 +7,38 @@ export class Monster
         this.maxHealth = 100;
 
         this.element = element;
+
+        this.enemyUI = document.getElementById("enemy_card");
+    }
+
+    takeDmg(dmg)
+    {
+        if(this.health < dmg)
+        {
+            this.health = 0;
+            this.death()
+        }
+        else
+            this.health-=dmg;
+    }
+
+    dealDmg(entity)
+    {
+        entity.takeDmg(20)
+    }
+
+    death()
+    {
+        console.log("Enemy Died")
+    }
+
+    flashEnemyUI()
+    {
+        const hp = document.getElementById("player_stats").UIquerySelectorAll("h4")[0];
+        hp.classList.add("hp-animation");
+
+        setTimeout(() => {
+            hp.classList.remove("hp-animation");
+        }, 200);
     }
 }
