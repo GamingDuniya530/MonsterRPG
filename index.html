@@ -17,21 +17,30 @@
 
 
     <div id="root_in_game">
-        <div id="top_panel">
-            <div class="card" id="enemy_card">
-                <img src="assets/blaze_face.png">
-                <h4>Blaze</h4>
-                <h4>HP: 120/200</h4>
+        <div id="top_panel" class="entity_panel">
+            <div class="stats" id="monster_stats">
+                <img src="assets/blaze_face.png" alt="icon" style="grid-area: img;">
+                <h4 id="monster_name" style="grid-area: name;">Blaze</h4>
+                <div id="monster_stats_text" class="stats_text" style="grid-area: stats;">
+                    <h4>HP: 120/200</h4>
+                    <h4>Defence: 0</h4>
+                    <h4>Enement: Fire</h4>
+                </div>
             </div>
         </div>
-        <div id="bottom_panel">
-            <div class="card">
-                <img src="assets/steve_face.png">
-                <h4>STEVE</h4>
-            </div>
-            <div id="player_stats" id="player_card">
-                <h4>Health:100/100</h4>
-                <h4>Mana:80/100</h4>
+        <div id="mid_panel">
+            <h2></h2>
+        </div>
+        <div id="bottom_panel" class="entity_panel">
+            <div class="stats">
+                <img src="assets/steve_face.png" alt="icon" style="grid-area: img;">
+                <h4 id="player_name" style="grid-area: name;">STEVE</h4>
+                <div id="player_stats_text" class="stats_text" style="grid-area: stats;">
+                    <h4>Health:100/100</h4>
+                    <h4>Defence: 0</h4>
+                    <h4>Mana:80/100</h4>
+                    <h4>Atk Multipier: 1.00</h4>
+                </div>
             </div>
             <div id="player_moves">
                 <button id="fireball">Fireball</button>

@@ -5,10 +5,11 @@ export class Monster
 
         this.health = 100;
         this.maxHealth = 100;
+        this.defence = 0;
 
         this.element = element;
 
-        this.enemyUI = document.getElementById("enemy_card");
+        this.monsterUI = document.getElementById("monster_stats_text");
     }
 
     takeDmg(dmg)
@@ -29,12 +30,12 @@ export class Monster
 
     death()
     {
-        console.log("Enemy Died")
+        console.log("Monster Died")
     }
 
-    flashEnemyUI()
+    flashPlayerUI(player)
     {
-        const hp = document.getElementById("player_stats").UIquerySelectorAll("h4")[0];
+        const hp = player.playerUI.UIquerySelectorAll("h4")[0];
         hp.classList.add("hp-animation");
 
         setTimeout(() => {

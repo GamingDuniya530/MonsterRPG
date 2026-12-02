@@ -59,86 +59,120 @@ body {
     background-color: rgba(255, 255, 255, 0.5);
 }
 
-#root_in_game{
+#root_in_game {
     height: 100vh;
     width: 100vw;
 
 
     display: grid;
-    grid-template-rows: 1fr 36vh;
+    grid-template-rows: 25vh 1fr 25vh;
 }
-#top_panel{
+
+.entity_panel {
     border: 2px solid black;
     border-radius: 1rem;
-    margin: 1rem;
+    margin: .5rem;
 
     display: flex;
     align-items: flex-start;
 }
-#bottom_panel{
+
+.stats{
+    height: 20vh;
+    width: fit-content;
+
+
     border: 2px solid black;
     border-radius: 1rem;
-    margin: 1rem;
-    margin-top: 0;
+    margin: auto .5rem;
+    padding: .5rem;
 
-    display: flex;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    grid-template-rows: 1fr 1fr;
+
+    gap: .5rem;
+
+    grid-template-areas: 
+    "img stats"
+    "name stats";
 }
 
-.card{
-    height: 30vh;
-    aspect-ratio: 3 / 4;
-
-    margin: 1rem;
-
-    border: 2px solid black;
-    border-radius: 1rem;
+.stats .stats_text{
+    padding: .5rem;
+    font-size: larger;
 
     display: flex;
-    align-items: center;
-    justify-content: center;
-
     flex-direction: column;
-}
-.card h4{
-    font-size: xx-large;
-}
-.card img{
-    display: block;
-    width: 80%;
-    aspect-ratio: 1;
-    border-radius: 1rem;
 
-    position: relative;
-    top: -1rem;
+    gap: .5rem;
+}
+
+.stats > h4{
+    text-align: center;
+    font-size: larger;
+}
+
+.stats img{
+    height: 12vh;
+    aspect-ratio: 1;
+
+    border-radius: 1rem;
+}
+
+#top_panel {
+    /* background: linear-gradient(
+        to bottom,
+        skyblue 80%,
+        pink 20%
+    ); */
+    background-color: rgba(135, 206, 235, 0.5);
+}
+
+#mid_panel {
+    border: 2px solid black;
+    border-radius: 1rem;
+    margin: 0 .5rem;
+    padding: 2rem .5rem;
+
+    display: flex;
+    align-items: flex-start;
+
+    /* background: linear-gradient(
+        to bottom,
+        pink 30%,
+        white 30% 70%,
+        pink 70%
+    ); */
+
+    background-color: white;
+
+    overflow-y: auto;
+}
+
+#mid_panel h2{
+    margin: auto;
+    text-align: center;
+}
+
+#bottom_panel {
+        /* background: linear-gradient(
+        to bottom,
+        pink 20%,
+        skyblue 20%
+    ); */
+
+    background-color: rgba(255, 192, 203, 0.5);
 }
 
 .hp-animation {
     transform: scale(1.05);
     color: rgb(255, 97, 97);
 }
+
 .hp-animation-heal {
     transform: scale(1.05);
     color: rgb(97, 255, 100);
-}
-
-#enemy_card h4{
-    transition: transform 0.2s ease, color 0.2s ease;
-}
-
-#player_stats {
-    height: 90%;
-    padding-top: 1rem;
-
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: .5rem;
-}
-#player_stats h4{
-    font-size: x-large;
-    transition: transform 0.2s ease, color 0.2s ease;
 }
 
 #player_moves {
